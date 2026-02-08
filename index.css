@@ -1,0 +1,33 @@
+body {
+  font-family: "Playpen Sans", "Noto Sans TC", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+}
+
+/* cart */
+.quantity-input {
+  width: 45px;
+  /* pointer-events: none; */
+}
+.cart-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.cart-table th,
+.cart-table td {
+  vertical-align: middle;
+}
+
+td.product-name {
+  white-space: normal; /* 文字可換行 */
+  text-align: center;
+}
+
+td.fixed {
+  white-space: nowrap; /* 固定欄位不換行 */
+  text-align: center;
+}
